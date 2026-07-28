@@ -1,0 +1,321 @@
+@import "tailwindcss";
+
+html.light {
+  color-scheme: light;
+}
+
+html.light body {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+/* Background overrides for Light Mode */
+html.light .bg-slate-950,
+html.light .bg-slate-950\/90,
+html.light .bg-slate-950\/95,
+html.light .bg-slate-950\/40,
+html.light .bg-slate-950\/50,
+html.light .bg-slate-950\/80 {
+  background-color: #ffffff !important;
+}
+
+html.light .bg-slate-900,
+html.light .bg-slate-900\/80,
+html.light .bg-slate-900\/90,
+html.light .bg-slate-900\/50,
+html.light .bg-slate-900\/60,
+html.light .bg-slate-900\/40,
+html.light .bg-slate-900\/30 {
+  background-color: #f1f5f9 !important;
+}
+
+html.light .bg-slate-800,
+html.light .bg-slate-800\/80,
+html.light .bg-slate-800\/60,
+html.light .bg-slate-800\/50,
+html.light .bg-slate-800\/40 {
+  background-color: #e2e8f0 !important;
+}
+
+/* Text color overrides for Light Mode */
+html.light .text-slate-100,
+html.light .text-slate-200 {
+  color: #0f172a !important;
+}
+
+html.light .text-slate-300 {
+  color: #1e293b !important;
+}
+
+html.light .text-slate-400 {
+  color: #334155 !important;
+}
+
+html.light .text-slate-500 {
+  color: #475569 !important;
+}
+
+/* Border color overrides for Light Mode */
+html.light .border-slate-800,
+html.light .border-slate-800\/80,
+html.light .border-slate-800\/50,
+html.light .border-slate-700,
+html.light .border-slate-900\/50 {
+  border-color: #cbd5e1 !important;
+}
+
+/* Modal overlay backdrop fix */
+html.light .fixed.inset-0.bg-slate-950\/80,
+html.light .fixed.inset-0.bg-slate-950\/70,
+html.light .fixed.inset-0.bg-slate-950\/60,
+html.light .fixed.inset-0.bg-black\/80,
+html.light .fixed.inset-0.bg-black\/60 {
+  background-color: rgba(15, 23, 42, 0.65) !important;
+}
+
+/* Header shadow in light mode */
+html.light header {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Custom Accent Color Theme Overrides */
+
+/* Violet / Cyberpunk Theme */
+[data-color="violet"] .text-emerald-400,
+[data-color="violet"] .text-emerald-300,
+[data-color="violet"] .text-emerald-500 {
+  color: #a78bfa !important;
+}
+[data-color="violet"] .bg-emerald-500 {
+  background-color: #8b5cf6 !important;
+}
+[data-color="violet"] .hover\:bg-emerald-400:hover {
+  background-color: #a78bfa !important;
+}
+[data-color="violet"] .hover\:bg-emerald-500:hover {
+  background-color: #7c3aed !important;
+}
+[data-color="violet"] .border-emerald-500,
+[data-color="violet"] .border-emerald-500\/20,
+[data-color="violet"] .border-emerald-500\/30,
+[data-color="violet"] .border-emerald-500\/40 {
+  border-color: rgba(139, 92, 246, 0.4) !important;
+}
+[data-color="violet"] .bg-emerald-500\/10 {
+  background-color: rgba(139, 92, 246, 0.12) !important;
+}
+[data-color="violet"] .bg-emerald-500\/20 {
+  background-color: rgba(139, 92, 246, 0.22) !important;
+}
+[data-color="violet"] .from-emerald-500 {
+  --tw-gradient-from: #8b5cf6 var(--tw-gradient-from-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-from), var(--tw-gradient-to)) !important;
+}
+[data-color="violet"] .to-teal-600 {
+  --tw-gradient-to: #6366f1 var(--tw-gradient-to-position) !important;
+}
+[data-color="violet"] .shadow-emerald-500\/20 {
+  box-shadow: 0 10px 15px -3px rgba(139, 92, 246, 0.25), 0 4px 6px -4px rgba(139, 92, 246, 0.25) !important;
+}
+
+/* Sapphire Blue Theme */
+[data-color="sapphire"] .text-emerald-400,
+[data-color="sapphire"] .text-emerald-300,
+[data-color="sapphire"] .text-emerald-500 {
+  color: #60a5fa !important;
+}
+[data-color="sapphire"] .bg-emerald-500 {
+  background-color: #3b82f6 !important;
+}
+[data-color="sapphire"] .hover\:bg-emerald-400:hover {
+  background-color: #60a5fa !important;
+}
+[data-color="sapphire"] .hover\:bg-emerald-500:hover {
+  background-color: #2563eb !important;
+}
+[data-color="sapphire"] .border-emerald-500,
+[data-color="sapphire"] .border-emerald-500\/20,
+[data-color="sapphire"] .border-emerald-500\/30,
+[data-color="sapphire"] .border-emerald-500\/40 {
+  border-color: rgba(59, 130, 246, 0.4) !important;
+}
+[data-color="sapphire"] .bg-emerald-500\/10 {
+  background-color: rgba(59, 130, 246, 0.12) !important;
+}
+[data-color="sapphire"] .bg-emerald-500\/20 {
+  background-color: rgba(59, 130, 246, 0.22) !important;
+}
+[data-color="sapphire"] .from-emerald-500 {
+  --tw-gradient-from: #3b82f6 var(--tw-gradient-from-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-from), var(--tw-gradient-to)) !important;
+}
+[data-color="sapphire"] .to-teal-600 {
+  --tw-gradient-to: #0284c7 var(--tw-gradient-to-position) !important;
+}
+[data-color="sapphire"] .shadow-emerald-500\/20 {
+  box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.25), 0 4px 6px -4px rgba(59, 130, 246, 0.25) !important;
+}
+
+/* Amber Gold Theme */
+[data-color="amber"] .text-emerald-400,
+[data-color="amber"] .text-emerald-300,
+[data-color="amber"] .text-emerald-500 {
+  color: #fbbf24 !important;
+}
+[data-color="amber"] .bg-emerald-500 {
+  background-color: #f59e0b !important;
+}
+[data-color="amber"] .hover\:bg-emerald-400:hover {
+  background-color: #fbbf24 !important;
+}
+[data-color="amber"] .hover\:bg-emerald-500:hover {
+  background-color: #d97706 !important;
+}
+[data-color="amber"] .border-emerald-500,
+[data-color="amber"] .border-emerald-500\/20,
+[data-color="amber"] .border-emerald-500\/30,
+[data-color="amber"] .border-emerald-500\/40 {
+  border-color: rgba(245, 158, 11, 0.4) !important;
+}
+[data-color="amber"] .bg-emerald-500\/10 {
+  background-color: rgba(245, 158, 11, 0.12) !important;
+}
+[data-color="amber"] .bg-emerald-500\/20 {
+  background-color: rgba(245, 158, 11, 0.22) !important;
+}
+[data-color="amber"] .from-emerald-500 {
+  --tw-gradient-from: #f59e0b var(--tw-gradient-from-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-from), var(--tw-gradient-to)) !important;
+}
+[data-color="amber"] .to-teal-600 {
+  --tw-gradient-to: #ea580c var(--tw-gradient-to-position) !important;
+}
+[data-color="amber"] .shadow-emerald-500\/20 {
+  box-shadow: 0 10px 15px -3px rgba(245, 158, 11, 0.25), 0 4px 6px -4px rgba(245, 158, 11, 0.25) !important;
+}
+
+/* Crimson Rose Theme */
+[data-color="crimson"] .text-emerald-400,
+[data-color="crimson"] .text-emerald-300,
+[data-color="crimson"] .text-emerald-500 {
+  color: #fb7185 !important;
+}
+[data-color="crimson"] .bg-emerald-500 {
+  background-color: #f43f5e !important;
+}
+[data-color="crimson"] .hover\:bg-emerald-400:hover {
+  background-color: #fb7185 !important;
+}
+[data-color="crimson"] .hover\:bg-emerald-500:hover {
+  background-color: #e11d48 !important;
+}
+[data-color="crimson"] .border-emerald-500,
+[data-color="crimson"] .border-emerald-500\/20,
+[data-color="crimson"] .border-emerald-500\/30,
+[data-color="crimson"] .border-emerald-500\/40 {
+  border-color: rgba(244, 63, 94, 0.4) !important;
+}
+[data-color="crimson"] .bg-emerald-500\/10 {
+  background-color: rgba(244, 63, 94, 0.12) !important;
+}
+[data-color="crimson"] .bg-emerald-500\/20 {
+  background-color: rgba(244, 63, 94, 0.22) !important;
+}
+[data-color="crimson"] .from-emerald-500 {
+  --tw-gradient-from: #f43f5e var(--tw-gradient-from-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-from), var(--tw-gradient-to)) !important;
+}
+[data-color="crimson"] .to-teal-600 {
+  --tw-gradient-to: #e11d48 var(--tw-gradient-to-position) !important;
+}
+[data-color="crimson"] .shadow-emerald-500\/20 {
+  box-shadow: 0 10px 15px -3px rgba(244, 63, 94, 0.25), 0 4px 6px -4px rgba(244, 63, 94, 0.25) !important;
+}
+
+/* Electric Cyan Theme */
+[data-color="cyan"] .text-emerald-400,
+[data-color="cyan"] .text-emerald-300,
+[data-color="cyan"] .text-emerald-500 {
+  color: #22d3ee !important;
+}
+[data-color="cyan"] .bg-emerald-500 {
+  background-color: #06b6d4 !important;
+}
+[data-color="cyan"] .hover\:bg-emerald-400:hover {
+  background-color: #22d3ee !important;
+}
+[data-color="cyan"] .hover\:bg-emerald-500:hover {
+  background-color: #0891b2 !important;
+}
+[data-color="cyan"] .border-emerald-500,
+[data-color="cyan"] .border-emerald-500\/20,
+[data-color="cyan"] .border-emerald-500\/30,
+[data-color="cyan"] .border-emerald-500\/40 {
+  border-color: rgba(6, 182, 212, 0.4) !important;
+}
+[data-color="cyan"] .bg-emerald-500\/10 {
+  background-color: rgba(6, 182, 212, 0.12) !important;
+}
+[data-color="cyan"] .bg-emerald-500\/20 {
+  background-color: rgba(6, 182, 212, 0.22) !important;
+}
+[data-color="cyan"] .from-emerald-500 {
+  --tw-gradient-from: #06b6d4 var(--tw-gradient-from-position) !important;
+  --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-from), var(--tw-gradient-to)) !important;
+}
+[data-color="cyan"] .to-teal-600 {
+  --tw-gradient-to: #0f766e var(--tw-gradient-to-position) !important;
+}
+[data-color="cyan"] .shadow-emerald-500\/20 {
+  box-shadow: 0 10px 15px -3px rgba(6, 182, 212, 0.25), 0 4px 6px -4px rgba(6, 182, 212, 0.25) !important;
+}
+
+@media print {
+  /* Hide all elements during print */
+  body * {
+    visibility: hidden;
+  }
+
+  /* Show only the printable resume element and its children */
+  #resume-printable-area, #resume-printable-area * {
+    visibility: visible;
+  }
+
+  #resume-printable-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 24px !important;
+    background-color: #ffffff !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    border: none !important;
+    font-size: 10pt;
+    line-height: 1.4;
+  }
+
+  /* Override dark colors for printing */
+  #resume-printable-area h1,
+  #resume-printable-area h2,
+  #resume-printable-area h3,
+  #resume-printable-area p,
+  #resume-printable-area li,
+  #resume-printable-area span,
+  #resume-printable-area div,
+  #resume-printable-area strong {
+    color: #000000 !important;
+  }
+
+  #resume-printable-area a {
+    color: #1d4ed8 !important;
+    text-decoration: underline;
+  }
+
+  /* Hide print controls in modal header */
+  .no-print {
+    display: none !important;
+  }
+}
